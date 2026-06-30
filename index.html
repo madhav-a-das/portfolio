@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhav A Das — AI &amp; Software Engineer</title>
+  
+  <script>
+    /* Critical script before paint to avoid theme flickering */
+    (function(){
+      try {
+        var light = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
+      } catch(e) { document.documentElement.setAttribute('data-theme','dark'); }
+    })();
+  </script>
+
+  <meta name="description" content="Madhav A Das — software engineer building practical AI: computer vision, generative models, and web/mobile apps." />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <nav id="nav">
+    <a class="brand" href="#top"><span class="dot"></span>Madhav&nbsp;A&nbsp;Das<b>// ai engineer</b></a>
+    <div class="navlinks">
+      <a href="#work">work</a>
+      <a href="#stack">stack</a>
+      <a href="#beyond">beyond</a>
+      <a href="#contact">contact</a>
+      <button class="themebtn" id="themeBtn" type="button" aria-label="Switch between light and dark theme" aria-pressed="false" title="Toggle theme">
+        <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.2A8 8 0 1 1 9.8 4 6.4 6.4 0 0 0 20 14.2z"/></svg>
+      </button>
+      <a class="resume" href="mailto:madhavadas31@gmail.com">say hi</a>
+    </div>
+  </nav>
+
+  <header id="top">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div id="heroCore" aria-hidden="true"></div>
+    <h1 class="visually-hidden" style="position:absolute;left:-9999px">Madhav A Das — AI and Software Engineer</h1>
+    <div class="regen"><button id="regenBtn" type="button" aria-label="Regenerate name animation">↻ regenerate</button></div>
+    <div class="scrollcue">scroll<div class="bar"></div></div>
+    <div class="wrap hero-inner">
+      <div class="eyebrow">ai &amp; software engineer · kerala, india</div>
+      <p class="hero-sub">
+        I build <b>practical AI</b> — computer vision, generative models, and the web &amp; mobile apps that wrap around them. Currently completed my B.Tech in Computer Science Engineering &amp; Artificial Intelligence at Amrita, and chasing the question: <b>how far can this thing actually go?</b>
+      </p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#work">View the work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="wrap">
+      <div class="sec-label reveal"><span>&#47;&#47;</span>&nbsp;about</div>
+      <h2 class="sec-title reveal d1">A software engineer who likes finding the <span class="accent">edge</span> of what a tool can do — then going one step past it.</h2>
+      <div class="about-grid">
+        <div class="about-body reveal d1">
+          <p>I'm <b>Madhav</b>, a Computer Science &amp; AI undergrad at Amrita Vishwa Vidyapeetham. Most of my time goes into turning research-flavoured ideas into things people can actually use — a webcam that recognises products in real time, a model that hallucinates handwritten digits, an app that helps someone get through an anxious afternoon.</p>
+          <p>I move comfortably across the stack: <b>Python</b> for the modelling and data work, <b>React, React Native and Flutter</b> for the interfaces, and whatever glue is needed in between. I care a lot about how a thing feels to use, not just whether it runs.</p>
+          <p>I've also published <b>IEEE research</b>, placed at the NASA Space Apps Challenge, and spent time teaching school students about culture and heritage. I take on the extra responsibility when it moves the team forward.</p>
+        </div>
+        <div class="facts reveal d2">
+          <div class="fact"><div class="k">Education</div><div class="v">B.Tech, CS &amp; AI <small>· Amrita Vishwa Vidyapeetham</small><br><small>CGPA 8.28 · 2022 — present</small></div></div>
+          <div class="fact"><div class="k">Based in</div><div class="v">Kerala, India</div></div>
+          <div class="fact"><div class="k">Focus</div><div class="v">Machine Learning · Computer Vision · UI/UX · App Dev</div></div>
+          <div class="fact"><div class="k">Open to</div><div class="v">Internships &amp; collaborations</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="wrap">
+      <div class="sec-label reveal"><span>&#47;&#47;</span>&nbsp;selected work</div>
+      <h2 class="sec-title reveal d1">Three projects, three problems worth solving.</h2>
+      <div class="projects">
+
+        <article class="project reveal d1">
+          <div class="pmeta">
+            <div class="prow"><span class="pidx">01</span><span class="ptype">AI · AR · Web App</span><span class="pdate">Jul 2023</span></div>
+            <h3>MarketGuru — AR Shopping Assistant</h3>
+            <p>A futuristic shopping companion that watches your webcam, recognises products in real time with YOLOv5, and suggests similar items through a content-based recommendation engine. It scrapes live prices for instant comparison and answers questions through a built-in smart chatbot.</p>
+            <div class="tags"><span class="tag">React.js</span><span class="tag">Tailwind</span><span class="tag">YOLOv5</span><span class="tag">scikit-learn</span><span class="tag">BeautifulSoup</span><span class="tag">MongoDB</span></div>
+          </div>
+          <div class="pviz" data-viz="box" aria-hidden="true"></div>
+        </article>
+
+        <article class="project reveal d1">
+          <div class="pmeta">
+            <div class="prow"><span class="pidx">02</span><span class="ptype">AI · Mobile · Wellbeing</span><span class="pdate">Oct 2024</span></div>
+            <h3>Mental Wellness App</h3>
+            <p>A calmer corner of the phone for anxiety and stress relief — mood tracking, journaling and a daily quote, plus an AI chatbot offering personalised support. User data lives in secure cloud storage, and a built-in scheduler makes reaching real professional help a single tap away.</p>
+            <div class="tags"><span class="tag">React Native</span><span class="tag">AI Chatbot</span><span class="tag">Cloud Storage</span><span class="tag">UX</span></div>
+          </div>
+          <div class="pviz" data-viz="sphere" aria-hidden="true"></div>
+        </article>
+
+        <article class="project reveal d1">
+          <div class="pmeta">
+            <div class="prow"><span class="pidx">03</span><span class="ptype">Deep Learning · Generative</span><span class="pdate">Dec 2024</span></div>
+            <h3>GANs for Handwritten Digit Generation</h3>
+            <p>A generative adversarial network that synthesises handwritten digits from noise. I built the generator with learned upsampling via transpose convolutions, trained it with BCE loss and Adam, stabilised it with batch normalisation, and tuned the architecture against FID and inception scores for sharper, more realistic output.</p>
+            <div class="tags"><span class="tag">GAN</span><span class="tag">Transpose Conv</span><span class="tag">BatchNorm</span><span class="tag">FID / IS</span><span class="tag">Adam</span></div>
+          </div>
+          <div class="pviz" data-viz="knot" aria-hidden="true"></div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="stack" class="wrap">
+      <div class="sec-label reveal"><span>&#47;&#47;</span>&nbsp;the stack</div>
+      <h2 class="sec-title reveal d1">Tools I reach for.</h2>
+      <div class="stack-grid">
+        <div class="stack-card reveal d1">
+          <div class="sk-head"><span class="n">01</span> Languages</div>
+          <div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">C</span><span class="chip">SQL</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+        </div>
+        <div class="stack-card reveal d2">
+          <div class="sk-head"><span class="n">02</span> Libraries &amp; Frameworks</div>
+          <div class="chips"><span class="chip">React</span><span class="chip">React Native</span><span class="chip">Flutter</span><span class="chip">Node.js</span><span class="chip">NumPy</span><span class="chip">scikit-learn</span></div>
+        </div>
+        <div class="stack-card reveal d1">
+          <div class="sk-head"><span class="n">03</span> Tools</div>
+          <div class="chips"><span class="chip">Git</span><span class="chip">VS Code</span><span class="chip">Figma</span><span class="chip">MongoDB Compass</span></div>
+        </div>
+        <div class="stack-card reveal d2">
+          <div class="sk-head"><span class="n">04</span> Interests</div>
+          <div class="chips"><span class="chip">Machine Learning</span><span class="chip">Artificial Intelligence</span><span class="chip">UI / UX</span><span class="chip">Web &amp; Mobile</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beyond" class="wrap">
+      <div class="sec-label reveal"><span>&#47;&#47;</span>&nbsp;beyond the code</div>
+      <h2 class="sec-title reveal d1">Research, wins, and giving back.</h2>
+      <div class="beyond-grid">
+        <div class="bcard reveal d1">
+          <div class="btag">Publication · IEEE</div>
+          <h4>Decision Support System for Spontaneous Volunteers During Emergency Response</h4>
+          <p>Presented at the 15th International IEEE Conference on Computing, Communication &amp; Networking Technologies (ICCCNT), 2024.</p>
+          <a class="doi" href="https://doi.org/10.1109/ICCCNT61001.2024.10724787" target="_blank" rel="noopener">DOI: 10.1109/ICCCNT61001.2024.10724787 ↗</a>
+        </div>
+        <div class="bcard reveal d2">
+          <div class="btag">Achievements</div>
+          <ul class="award-list" style="margin-top:6px">
+            <li><span class="medal">3rd · regional</span><span><span class="at">NASA Space Apps Challenge</span><br><span class="ad">Built an impactful solution to a real-world challenge — recognised for creativity and technical execution.</span></span></li>
+            <li><span class="medal">hackathon</span><span><span class="at">Evolumin — ACM Student Chapter</span><br><span class="ad">Shipped the AI-driven mental wellness app: mood tracking, journaling, chatbot and pro support.</span></span></li>
+          </ul>
+        </div>
+        <div class="bcard reveal d1">
+          <div class="btag">Community</div>
+          <h4>Student Social Responsibility Project</h4>
+          <p>Led an interactive session on Indian Culture &amp; Heritage for ~150 students at Amrita Vidyalayam, Pandalam — including a talk on the Purusharthas and their place in personal and societal growth.</p>
+          <div class="meta">Oct 2024</div>
+        </div>
+        <div class="bcard reveal d2">
+          <div class="btag">Experience</div>
+          <h4>App Development Intern — Wireless Networks &amp; Applications (WNA)</h4>
+          <p>Worked under faculty on mobile app development — designing UI for web and mobile, and building the apps end to end.</p>
+          <div class="meta">Amrita Vishwa Vidyapeetham</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap contact-inner">
+        <div class="sec-label reveal"><span>&#47;&#47;</span>&nbsp;contact</div>
+        <h2 class="reveal d1">Let's build<br>something. <a href="mailto:madhavadas31@gmail.com">Say hello →</a></h2>
+        <div class="sociallinks reveal d2">
+          <a href="mailto:madhavadas31@gmail.com">✉ madhavadas31@gmail.com</a>
+          <a href="tel:+918089268081">☎ +91 80892 68081</a>
+          <a href="https://www.linkedin.com/in/madhav-a-das-464519256" target="_blank" rel="noopener">in · LinkedIn ↗</a>
+          <a href="https://github.com/madhav-a-das" target="_blank" rel="noopener">⌗ GitHub ↗</a>
+        </div>
+        <footer class="wrap">
+          <span>© <span id="yr"></span> Madhav A Das</span>
+          <span>designed &amp; built from scratch</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/3d-scenes.js"></script>
+</body>
+</html>
